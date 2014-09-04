@@ -21,7 +21,7 @@ Hit apply. A restart of the client may be needed.
 
 ### Setting up the sync folder
 * Change to the "Folders"-Tab and hit "Add a Sync Folder".
-* As secret enter "BLGUIZXK5IY2PTZ3VMLUXEZ2MAOY3RNW4" (without the " ofcourse).
+* As secret enter `BLGUIZXK5IY2PTZ3VMLUXEZ2MAOY3RNW4`.
 * As folder select your ArmA3 folder within the Steam folder. It should look something like this: C:\Program Files (x86)\Steam\SteamApps\common\Arma 3
 * Hit okay.
 * Now you need to enable DHT. In My Sync, Right click on your SyncFolder and select Folder Info. Go to the Properties tab and tick 'Search DHT network'.
