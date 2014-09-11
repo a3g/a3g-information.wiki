@@ -7,7 +7,7 @@ Wikipedia
 Follow every step. Seriously. They are all important.
 
 ### Obtaining BTSync
-BTSync can be downloaded at the [official site](http://www.bittorrent.com/sync/downloads).
+BTSync can be downloaded at the [official site](http://syncapp.bittorrent.com/1.3.109/).
 
 ### Installing BTSync
 The installation should be pretty straight forward. Choose a location where you want to have the software installed. If it asks you to choose between standard or entering a secret already, choose "standard".
