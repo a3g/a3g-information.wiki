@@ -27,7 +27,7 @@ Hit apply. A restart of the client may be needed.
 * Now you need to enable DHT. In My Sync, Right click on your SyncFolder and select Folder Info. Go to the Properties tab and tick 'Search DHT network'.
 * If you already have the mods installed. Check the FAQ below - it should answer your questions about modified data. BTSync should start the syncing process automatically. It may take a while.
 
-### Setting up ARMA3
+### Setting up Arma 3
 When the sync finishes you still have to install the 32 or 64 bit ACRE plugins for teamspeak. They are located in the "Readme" folder. For further information about setting up ACRE consult the ACRE tutorial found at [this](http://pastebin.com/iZEkk8f0) link.
 Further you still need to add the launch parameter to your Arma 3 installation. To do that, hit right click on Arma 3 in the steam list of games. Select "Properties" -> "Set launch options" and add in the end the following statement: `-mod=@a3gMP;@a3gCP;@A3MP;@a3gMaps;@a3gOMP`.
 
