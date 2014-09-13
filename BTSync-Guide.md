@@ -49,7 +49,7 @@ To simplify the installation process. To avoid people fucking it up, and to ditc
 ### Do I have to use this Sync?
 Yes.
 
-### I can't write to my ArmA folder!
+### I can't write to my Arma 3 folder!
 Run BTSync as admin.
 
 ### I still have a question!
