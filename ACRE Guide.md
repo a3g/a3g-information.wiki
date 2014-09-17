@@ -113,9 +113,9 @@ Note that you may turn individual users up or down as well, by rightclicking the
 
 # Troubleshooting
 
-⋅⋅*Go through every step again.
-⋅⋅*_Go through every step again._ (Seriously. Fucking do it. We wrote this guide for a reason.)
-⋅⋅*Restart Teamspeak.
+* Go through every step again.
+* _Go through every step again._ (Seriously. Fucking do it. We wrote this guide for a reason.)
+ * Restart Teamspeak.
 ⋅⋅*Try updating CBA.
 ⋅⋅*Try downgrading TS. (Make sure you're on **0.12**)
 ⋅⋅*Try downgrading CBA.
