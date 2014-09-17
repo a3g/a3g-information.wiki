@@ -138,7 +138,7 @@ A zip/rar/7z file with in it:
 
 # Further Reading 
 
-**1)	ACRE controls (DEFAULT)**
+1)	ACRE controls (DEFAULT)
 
 * **CTRL + SHIFT + S or A** - Cycle between radios (switch between 343, 148, 119, 117F)
 * **CTRL + SHIFT + X** - Open selected radio interface
@@ -160,10 +160,8 @@ A zip/rar/7z file with in it:
 
 Do note that, due to the shitty port we use, they rarely work well and tend to bug out.  ACRE2 is in beta and we will switch sooner or later.  Thankfully.
 
-	PRESETS
-	 Which radio you use per preset is defined as which radio you picked up first.
-	 If the mission maker adds a 148 to your gear before adding a 343, SHIFT + 1 will use the 148.
-	 You can change the presets around by dropping radios and picking them up in sequence.
+#####PRESETS
+Which radio you use per preset is defined as which radio you picked up first. If the mission maker adds a 148 to your gear before adding a 343, SHIFT + 1 will use the 148. You can change the presets around by dropping radios and picking them up in sequence.
 
 
 2)Keep your radio messages clear and short.
@@ -190,12 +188,9 @@ This means that you have to take these factors into account when you are plannin
    - HI will do approximately 8-10km depending on line of site. This will change with elevation
    - PA will go 35-40km.
  
-   Pilots can use the 117 from the helicopters. Just press ALT + SHIFT + Q when in a helicopter or armor.
-   148 is used by squadleaders to communicate with eachother.
-   119 is for RTOs (Radio Telephone Operators)
+Pilots can use the 117 from the helicopters. Just press ALT + SHIFT + Q when in a helicopter or armor.  148 is used by squadleaders to communicate with eachother.  119 is for RTOs (Radio Telephone Operators)
    
-   Just an observation: the 117, 119, 148 and 152 all use the same bandwidth, so they can talk to each other. The only difference basically is range. 
-   343 is the only radio which can't communicate with radios other than itself. 
+The 117, 119, 148 and 152 all use the same bandwidth, so they can talk to each other. The only difference basically is range. 343 is the only radio which can't communicate with radios other than itself. 
 
 10) Command radio power setting cheat sheet
   148 SQL radio max power is 5000. 
@@ -208,22 +203,22 @@ This means that you have to take these factors into account when you are plannin
   To do this, open up the radio and click the left-most knob (PWR) twice.
 
 11) Useful links 
-	http://www.youtube.com/watch?feature=player_embedded&v=fQIOQ-zRuM8 
-	Explains how ACRE works, differences of radio types and other basic stuff.
+http://www.youtube.com/watch?feature=player_embedded&v=fQIOQ-zRuM8 
+Explains how ACRE works, differences of radio types and other basic stuff.
 
-	http://img822.imageshack.us/img822/7221/bromahelp.png
-	BroMA's image guide, features some other useful	stuff aswell.
+http://img822.imageshack.us/img822/7221/bromahelp.png
+BroMA's image guide, features some other useful	stuff aswell.
 
-	http://olutta.org/forum/index.php?topic=2657.0
-	Troubleshooting, longer explanation of different radio types, their usages, controls, radio frequency basics etc.
+http://olutta.org/forum/index.php?topic=2657.0
+Troubleshooting, longer explanation of different radio types, their usages, controls, radio frequency basics etc.
 
-	http://thenakedfanatics.com/showthread.php?9353-How-To-Install-Your-ACRE-Addon
-	Troubleshooting, installation guide etc.
+http://thenakedfanatics.com/showthread.php?9353-How-To-Install-Your-ACRE-Addon
+Troubleshooting, installation guide etc.
 
  
 12) Feel free to suggest links and tips for this guide in the thread, chat or TS.
 
-#1 Props 
+##1 Props 
 
 Von_Lipwig (TNF forums)
 
