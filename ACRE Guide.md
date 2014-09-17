@@ -32,18 +32,17 @@ Should be in the readme folder if you're using BTSync.
 ###4)Open Teamspeak and do the following:
 
 #####4.1)If you haven't used Teamspeak before:
-Settings  Setup Wizard (make sure to use push to talk instead of Voice detection) (Then step 4.2)
+Settings -> Setup Wizard (make sure to use push to talk instead of Voice detection) (Then step 4.2)
    
 #####4.2)If you have:
-       Settings -> Plugins -> Tick ACRE Plugin
+Settings -> Plugins -> Tick ACRE Plugin
 	   
 #####4.3)Add our Teamspeak server to your Bookmarks:
-       Bookmarks -> Add Bookmark -> Label it as you see fit -> Address: slashvg.voip01.com -> 
-      Nickname: Your ingame name -> Server Password: 123456
+Bookmarks -> Add Bookmark -> Label it as you see fit -> Address: slashvg.voip01.com -> Nickname: Your ingame name -> Server Password: 123456
  
 #####4.4)(optional)Disable Teamspeak 3 announcer sounds 
 
-     Bookmarks -> select the server (/a3g/) -> Bottom right [Sound Pack:] -> Sounds deactivated
+Bookmarks -> select the server (/a3g/) -> Bottom right [Sound Pack:] -> Sounds deactivated
 	   
 ##### 4.5)Make sure Teamspeak runs as Administrator (on Win7 and such)
 
