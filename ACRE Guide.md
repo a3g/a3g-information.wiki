@@ -117,11 +117,11 @@ Note that you may turn individual users up or down as well, by rightclicking the
 * _Go through every step again._ (Seriously. Fucking do it. We wrote this guide for a reason.)
 * Restart Teamspeak.
 * Try updating CBA.
-*Try downgrading TS. (Make sure you're on **0.12**)
-⋅⋅*Try downgrading CBA.
-⋅⋅*Make sure you have Microsoft Visual C++ 2010 redists installed
-⋅⋅*Make sure your DirectX is up to date and you've installed a redist at some point
-⋅⋅*Make sure ArmA and Teamspeak are installed on the same harddrive.
+* Try downgrading TS. (Make sure you're on **0.12**)
+* Try downgrading CBA.
+* Make sure you have Microsoft Visual C++ 2010 redists installed
+* Make sure your DirectX is up to date and you've installed a redist at some point
+* Make sure ArmA and Teamspeak are installed on the same harddrive.
 
 Still having issues? Hop in the thread/chat and give us this:
      
@@ -138,27 +138,27 @@ A zip/rar/7z file with in it:
 
 # Further Reading 
 
-1)	ACRE controls (DEFAULT)
+**1)	ACRE controls (DEFAULT)**
 
-⋅⋅***CTRL + SHIFT + S or A** - Cycle between radios (switch between 343, 148, 119, 117F)
-⋅⋅***CTRL + SHIFT + X** - Open selected radio interface
-          **CTRL + SHIFT + LEFT ARROW** - Set current radio into your left ear only
-          CTRL + SHIFT + RIGHT ARROW - Set current radio into your right ear only
-          CTRL + SHIFT + UP ARROW - Set current radio into both ears (default)
-          ALT + SHIFT + 1 - Preset: Talk first radio (see below)
-          ALT + SHIFT + 2 - Preset: Talk second radio (see below)
-          ALT + SHIFT + E - Self-interaction menu (Lower/Raise Headset, switch active radio)
-          ALT + SHIFT + Q - Use vehicle radio (only inside vehicles)
+* **CTRL + SHIFT + S or A** - Cycle between radios (switch between 343, 148, 119, 117F)
+* **CTRL + SHIFT + X** - Open selected radio interface
+* **CTRL + SHIFT + LEFT ARROW** - Set current radio into your left ear only
+* **CTRL + SHIFT + RIGHT ARROW** - Set current radio into your right ear only
+* **CTRL + SHIFT + UP ARROW** - Set current radio into both ears (default)
+* **ALT + SHIFT + 1** - Preset: Talk first radio (see below)
+* **ALT + SHIFT + 2** - Preset: Talk second radio (see below)
+* **ALT + SHIFT + E** - Self-interaction menu (Lower/Raise Headset, switch active radio)
+* **ALT + SHIFT + Q** - Use vehicle radio (only inside vehicles)
 
-	MOUSE-SCROLL-MENU
-	 "Lower Headset" - Lowers your 'headset', which results in reducing all radio volume by 50%. 
-	 Does not affect input.
-	 "Raise headset" - Shows up after lowering headset. 
-	 Raises your 'headset' again, resulting in full radio volume.
- 
-	VEHICLE AND RADIOS
-	 Vehicles have own radio. Use Alt + Shift + Q to take it in use. 
-	 Do note that, due to the shitty port we use, they rarely work well and tend to bug out.
+######MOUSE-SCROLL-MENU
+* "Lower Headset" - Lowers your 'headset', which results in reducing all radio volume by 50%.  Does not affect input.
+* "Raise headset" - Shows up after lowering headset. 
+* Raises your 'headset' again, resulting in full radio volume.
+
+#####VEHICLE AND RADIOS
+* Vehicles have own radio. Use Alt + Shift + Q to take it in use. 
+
+Do note that, due to the shitty port we use, they rarely work well and tend to bug out.  ACRE2 is in beta and we will switch sooner or later.  Thankfully.
 
 	PRESETS
 	 Which radio you use per preset is defined as which radio you picked up first.
