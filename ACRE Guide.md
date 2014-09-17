@@ -113,15 +113,15 @@ Note that you may turn individual users up or down as well, by rightclicking the
 
 # Troubleshooting
 
-Go through every step again.
-_Go through every step again._ (Seriously. Fucking do it. We wrote this guide for a reason.)
-Restart Teamspeak.
-Try updating CBA.
-Try downgrading TS. (Make sure you're on **0.12**)
-Try downgrading CBA.
-Make sure you have Microsoft Visual C++ 2010 redists installed
-Make sure your DirectX is up to date and you've installed a redist at some point
-Make sure ArmA and Teamspeak are installed on the same harddrive.
+⋅⋅*Go through every step again.
+⋅⋅*_Go through every step again._ (Seriously. Fucking do it. We wrote this guide for a reason.)
+⋅⋅*Restart Teamspeak.
+⋅⋅*Try updating CBA.
+⋅⋅*Try downgrading TS. (Make sure you're on **0.12**)
+⋅⋅*Try downgrading CBA.
+⋅⋅*Make sure you have Microsoft Visual C++ 2010 redists installed
+⋅⋅*Make sure your DirectX is up to date and you've installed a redist at some point
+⋅⋅*Make sure ArmA and Teamspeak are installed on the same harddrive.
 
 Still having issues? Hop in the thread/chat and give us this:
      
@@ -139,8 +139,9 @@ A zip/rar/7z file with in it:
 # Further Reading 
 
 1)	ACRE controls (DEFAULT)
-          **CTRL + SHIFT + S or A** - Cycle between radios (switch between 343, 148, 119, 117F)
-          **CTRL + SHIFT + X** - Open selected radio interface
+
+⋅⋅***CTRL + SHIFT + S or A** - Cycle between radios (switch between 343, 148, 119, 117F)
+⋅⋅***CTRL + SHIFT + X** - Open selected radio interface
           **CTRL + SHIFT + LEFT ARROW** - Set current radio into your left ear only
           CTRL + SHIFT + RIGHT ARROW - Set current radio into your right ear only
           CTRL + SHIFT + UP ARROW - Set current radio into both ears (default)
