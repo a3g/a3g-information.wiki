@@ -1,52 +1,64 @@
 temp copypaste
 
   FAQ & Howto: http://pastebin.com/pBcf47mz             -            Mods & content: http://pastebin.com/ZJfJXpvG
--------------------------------------------------------------------------------------------------------------------
-                                                  How to set up ACRE
--------------------------------------------------------------------------------------------------------------------
-0)Follow every step. Seriously. Check it. We wrote all this shit for a good reason.
 
-1)Use BTSync to sync up. see    http://pastebin.com/7ca37zw0
+#                                                  How to set up ACRE
+
+###0)Follow every step. 
+Seriously. Check it. We wrote all this shit for a good reason.
+
+###1)Use BTSync to sync up. 
+see    http://pastebin.com/7ca37zw0
   or grab it off the modpack; http://46.165.239.231/a3gMP.rar
  
-2)Install Teamspeak version 3.0.12.   Up/downgrade if you have a different version.
-  http://www.filehippo.com/download_teamspeak_client_64/15906/  (X64)
-  http://www.filehippo.com/download_teamspeak_client_32/15905/  (X86)
+###2)Install Teamspeak version 3.0.12.
+   Up/downgrade if you have a different version.
+
+  >  http://www.filehippo.com/download_teamspeak_client_64/15906/  (X64)
+
+  >  http://www.filehippo.com/download_teamspeak_client_32/15905/  (X86)
+
   Make sure ArmA and Teamspeak are installed on the same harddrive.
   You're not required to install Overwolf. Your call.
   30.0.13 has binding issues and 3.0.10 is too outdated.
-  Do NOT update.
+  **Do NOT update.**
  
-3) Grab the ACRE plugin .dll from the modpack. Should be in the readme folder if you're using BTSync.
+###3) Grab the ACRE plugin .dll from the modpack. 
+Should be in the readme folder if you're using BTSync.
   drag and drop/copypaste acre_win64.dll to your Teamspeak plugins folder. 
   (Readme/acre_win64.dll -> Program Files/Teamspeak 3 Client/Plugins)
   (If you're using a x86 version (program files (x86) ) use the acre_win32.dll plugin.)
  
-4)Open Teamspeak and do the following:
-   4.1)If you haven't used Teamspeak before:
+###4)Open Teamspeak and do the following:
+
+#####4.1)If you haven't used Teamspeak before:
        Settings -> Setup Wizard (make sure to use push to talk instead of Voice detection) (Then step 4.2)
-   4.2)If you have:
+   
+#####4.2)If you have:
        Settings -> Plugins -> Tick ACRE Plugin
 	   
-   4.3)Add our Teamspeak server to your Bookmarks
+#####4.3)Add our Teamspeak server to your Bookmarks:
        Bookmarks -> Add Bookmark -> Label it as you see fit -> Address: slashvg.voip01.com -> 
       Nickname: Your ingame name -> Server Password: 123456
  
-   4.4*)(optional)Disable Teamspeak 3 announcer sounds 
+#####4.4)(optional)Disable Teamspeak 3 announcer sounds 
+
      Bookmarks -> select the server (/a3g/) -> Bottom right [Sound Pack:] -> Sounds deactivated
 	   
-   4.5)Make sure Teamspeak runs as Administrator (on Win7 and such)
+##### 4.5)Make sure Teamspeak runs as Administrator (on Win7 and such)
+
      Right click on Teamspeak -> Properties -> Compatibility > Tick 'Run this program as administator' -> Apply
 	   
-   4.6)Options -> Hotkeys -> Bottom Right -> Direct input.
+#####4.6)Options -> Hotkeys -> Bottom Right -> Direct input.
      This prevents binding issues.
      Note: If this option is not available to you you need to downgrade to version 3.0.12 or lower.
 	 
-   4.7) Settings -> Options -> Playback -> +10
+#####4.7) Settings -> Options -> Playback -> +10
+
    Obviously up to the user to set the desired level, but +10 is a good start.
    Note that you may turn individual users up or down as well, by rightclicking them.
  
-5)Install the modpack.
+###5)Install the modpack.
    Steam -> Library -> Rclick on Arma 3 -> Properties -> Set launch options
    You're gonna want to put in the following:
    -mod=@a3gMP
@@ -57,50 +69,49 @@ temp copypaste
    Just make sure there's a space before the first dash and a ; seperating each mod. And no ; at the end.
    Do not add these mods through Expansions ingame since it breaks them. 
  
-6)Check if you have these files:
+###6)Check if you have these files:
   Arma 3\userconfig\acre\acre_clientside_config.hpp
   Arma 3\userconfig\acre\acre_keys.hpp
   If you don't have those files you fucked something up; they're in the modpack so try 'n find them.
  
-7)Make sure ArmA3 runs as Administrator
+###7)Make sure ArmA3 runs as Administrator
    Right click on arma3.exe -> Properties -> Compatibility > Tick 'Run this program as administator' -> Apply
 
-8)Boot up ArmA 3, go to Control settings (Options -> Controls -> Multiplayer) and change or unbind following keys:
+###8)Boot up ArmA 3, go to Control settings (Options -> Controls -> Multiplayer) and change or unbind following keys:
    *Voice Over Network: 2x Caps lock
    *Push To Talk: Caps lock
  
-9) In Control settings, go to Options -> Controls -> Multiplayer
+###9) In Control settings, go to Options -> Controls -> Multiplayer
    Bind a key to 'Talk on Direct Channel'. This is used to open the menu for the STACREadjust mod. 
    You can adjust the range at which your voice can be heard with this. You do not speak while using it.
    To use it, hold down the key you binded, scroll to the desired volume, then release the key. 
    Note that you cannot bind this key to a mouse button.
    Suggested: Numpad 5
 	
-10)Basic controls: 
+###10)Basic controls: 
    TS PTT key to talk in proximity chat (people around you will hear you)
    Capslock to talk on currently active radio
    You do NOT use any of the ingame binds to talk
    See below for more advanced controls
     
-11)Test the plugin. Join an ACRE-enabled Teamspeak server and join a server.
+###11)Test the plugin. Join an ACRE-enabled Teamspeak server and join a server.
    You can join the /a3g/ TS and server. You can also home-host an ARMA server.
    Once ingame press Capslock 
    If you hear a beep and see BROADCASTING in the bottom right corner it means ACRE is working.
    If not, you're probably going to have to start over. Check if you followed EVERY step.
 
-12*)(optional) Open ArmA3 and Options -> Sound -> Turn the VON and Radio sliders all the way down.
+#####12*)(optional) Open ArmA3 and Options -> Sound -> Turn the VON and Radio sliders all the way down.
    (This removes the "ENEMY INFANTRY SPOTTED" and people using ingame VON spam)
 
-13*)(optional)Default broadcasting hotkey for ACRE is Caps lock, if you want to rebind it do the following:
+#####13*)(optional)Default broadcasting hotkey for ACRE is Caps lock, if you want to rebind it do the following:
    Open acre_keys.hpp with Notepad -> Edit -> Find -> 'class PTTradio' without the 's -> Change the 'key = 58'
    to something else (for the list of keys and numbers, scroll all the way down) -> Save
 
-14*)(optional) Watch http://www.youtube.com/watch?v=qso322Ktizw for a video guide on ACRE usage.
+#####14*)(optional) Watch http://www.youtube.com/watch?v=qso322Ktizw for a video guide on ACRE usage.
 
 
--------------------------------------------------------------------------------------------------------------------
-                                              Troubleshooting
-------------------------------------------------------------------------------------------------------------------
+# Troubleshooting
+
 Go through every step again.
 Go through every step again. (Seriously. Fucking do it. We wrote this guide for a reason.)
 Restart Teamspeak.
@@ -124,9 +135,8 @@ A zip/rar/7z file with in it:
   -the path to your teamspeak
 
 
--------------------------------------------------------------------------------------------------------------------
-                                                  Further reading
--------------------------------------------------------------------------------------------------------------------
+# Further Reading 
+
 1)	ACRE controls (DEFAULT)
           CTRL + SHIFT + S or A - Cycle between radios (switch between 343, 148, 119, 117F)
           CTRL + SHIFT + X - Open selected radio interface
@@ -211,19 +221,27 @@ This means that you have to take these factors into account when you are plannin
  
 12) Feel free to suggest links and tips for this guide in the thread, chat or TS.
 
--------------------------------------------------------------------------------------------------------------------
-                                                  Props
-------------------------------------------------------------------------------------------------------------------
+#1 Props 
+
 Von_Lipwig (TNF forums)
+
 The folks in the threads, steam chat and teamspeak
+
 Soppa (Olutta forums)
+
 LastStandGamers(YouTube)
+
 Paliasso
+
 BroMA
+
 ACRE Team
+
 NASA (for putting this shit together originally)
+
 SonixApache (Final version and constant edits)
+
 (Probe1 and he misses sonix a lot)
 
-http://www.youtube.com/watch?v=qso322Ktizw
 
+http://www.youtube.com/watch?v=qso322Ktizw
