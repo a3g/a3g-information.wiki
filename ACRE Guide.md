@@ -46,16 +46,16 @@ Bookmarks -> select the server (/a3g/) -> Bottom right [Sound Pack:] -> Sounds d
 	   
 ##### 4.5)Make sure Teamspeak runs as Administrator (on Win7 and such)
 
-     Right click on Teamspeak -> Properties -> Compatibility > Tick 'Run this program as administator' -> Apply
+Right click on Teamspeak -> Properties -> Compatibility > Tick 'Run this program as administator' -> Apply
 	   
 #####4.6)Options -> Hotkeys -> Bottom Right -> Direct input.
-     This prevents binding issues.
-     Note: If this option is not available to you you need to downgrade to version 3.0.12 or lower.
+This prevents binding issues.
+Note: If this option is not available to you you need to downgrade to version 3.0.12 or lower.
 	 
 #####4.7) Settings -> Options -> Playback -> +10
 
-   Obviously up to the user to set the desired level, but +10 is a good start.
-   Note that you may turn individual users up or down as well, by rightclicking them.
+Obviously up to the user to set the desired level, but +10 is a good start.
+Note that you may turn individual users up or down as well, by rightclicking them.
  
 ###5)Install the modpack.
    Steam -> Library -> Rclick on Arma 3 -> Properties -> Set launch options
@@ -99,23 +99,25 @@ Bookmarks -> select the server (/a3g/) -> Bottom right [Sound Pack:] -> Sounds d
    If you hear a beep and see BROADCASTING in the bottom right corner it means ACRE is working.
    If not, you're probably going to have to start over. Check if you followed EVERY step.
 
-#####12*)(optional) Open ArmA3 and Options -> Sound -> Turn the VON and Radio sliders all the way down.
+###Optional Steps
+
+#####12) Open ArmA3 and Options -> Sound -> Turn the VON and Radio sliders all the way down.
    (This removes the "ENEMY INFANTRY SPOTTED" and people using ingame VON spam)
 
-#####13*)(optional)Default broadcasting hotkey for ACRE is Caps lock, if you want to rebind it do the following:
+#####13)Default broadcasting hotkey for ACRE is Caps lock, if you want to rebind it do the following:
    Open acre_keys.hpp with Notepad -> Edit -> Find -> 'class PTTradio' without the 's -> Change the 'key = 58'
    to something else (for the list of keys and numbers, scroll all the way down) -> Save
 
-#####14*)(optional) Watch http://www.youtube.com/watch?v=qso322Ktizw for a video guide on ACRE usage.
+#####14)Watch http://www.youtube.com/watch?v=qso322Ktizw for a video guide on ACRE usage.
 
 
 # Troubleshooting
 
 Go through every step again.
-Go through every step again. (Seriously. Fucking do it. We wrote this guide for a reason.)
+_Go through every step again._ (Seriously. Fucking do it. We wrote this guide for a reason.)
 Restart Teamspeak.
 Try updating CBA.
-Try downgrading TS. (Make sure you're on 0.12)
+Try downgrading TS. (Make sure you're on **0.12**)
 Try downgrading CBA.
 Make sure you have Microsoft Visual C++ 2010 redists installed
 Make sure your DirectX is up to date and you've installed a redist at some point
@@ -137,9 +139,9 @@ A zip/rar/7z file with in it:
 # Further Reading 
 
 1)	ACRE controls (DEFAULT)
-          CTRL + SHIFT + S or A - Cycle between radios (switch between 343, 148, 119, 117F)
-          CTRL + SHIFT + X - Open selected radio interface
-          CTRL + SHIFT + LEFT ARROW - Set current radio into your left ear only
+          **CTRL + SHIFT + S or A** - Cycle between radios (switch between 343, 148, 119, 117F)
+          **CTRL + SHIFT + X** - Open selected radio interface
+          **CTRL + SHIFT + LEFT ARROW** - Set current radio into your left ear only
           CTRL + SHIFT + RIGHT ARROW - Set current radio into your right ear only
           CTRL + SHIFT + UP ARROW - Set current radio into both ears (default)
           ALT + SHIFT + 1 - Preset: Talk first radio (see below)
