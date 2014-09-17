@@ -115,9 +115,9 @@ Note that you may turn individual users up or down as well, by rightclicking the
 
 * Go through every step again.
 * _Go through every step again._ (Seriously. Fucking do it. We wrote this guide for a reason.)
- * Restart Teamspeak.
-⋅⋅*Try updating CBA.
-⋅⋅*Try downgrading TS. (Make sure you're on **0.12**)
+* Restart Teamspeak.
+* Try updating CBA.
+*Try downgrading TS. (Make sure you're on **0.12**)
 ⋅⋅*Try downgrading CBA.
 ⋅⋅*Make sure you have Microsoft Visual C++ 2010 redists installed
 ⋅⋅*Make sure your DirectX is up to date and you've installed a redist at some point
