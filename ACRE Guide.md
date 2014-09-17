@@ -9,7 +9,6 @@ Seriously. Check it. We wrote all this shit for a good reason.
 
 ###1)Use BTSync to sync up. 
 see    http://pastebin.com/7ca37zw0
-  or grab it off the modpack; http://46.165.239.231/a3gMP.rar
  
 ###2)Install Teamspeak version 3.0.12.
    Up/downgrade if you have a different version.
@@ -58,20 +57,28 @@ Obviously up to the user to set the desired level, but +10 is a good start.
 Note that you may turn individual users up or down as well, by rightclicking them.
  
 ###5)Install the modpack.
-   Steam -> Library -> Rclick on Arma 3 -> Properties -> Set launch options
-   You're gonna want to put in the following:
-   -mod=@a3gMP
+Steam -> Library -> Rclick on Arma 3 -> Properties -> Set launch options
+You're gonna want to put in the following:
+   -mod=@FOLDERNAME
+
    Your line could look something like (don't just copypaste): 
+
    -mod=@a3gmp -nosplash -cpuCount=8 -high -maxMem=6142
+
    or 
-   -mod=@a3gMP;@a3gCP;@A3MP;@a3gMaps;@Blastcore-A3;@JSRS;@Landtex -nosplash -nopause -world=empty -maxmem=8190 -cpuCount=4 -nologs
-   Just make sure there's a space before the first dash and a ; seperating each mod. And no ; at the end.
-   Do not add these mods through Expansions ingame since it breaks them. 
+  
+  -mod=@a3gMP;@a3gMPO;@a3gCP;@A3MP;@a3gMaps -nosplash
+   
+Just make sure there's a space before the first dash and a ; seperating each mod. And no ; at the end.
+**Do not add these mods through Expansions in game since it breaks them. **
  
 ###6)Check if you have these files:
-  Arma 3\userconfig\acre\acre_clientside_config.hpp
-  Arma 3\userconfig\acre\acre_keys.hpp
-  If you don't have those files you fucked something up; they're in the modpack so try 'n find them.
+  
+Arma 3\userconfig\acre\acre_clientside_config.hpp
+
+Arma 3\userconfig\acre\acre_keys.hpp
+
+If you don't have those files you fucked something up; they're in the modpack so try 'n find them.
  
 ###7)Make sure ArmA3 runs as Administrator
    Right click on arma3.exe -> Properties -> Compatibility > Tick 'Run this program as administator' -> Apply
@@ -101,14 +108,11 @@ Note that you may turn individual users up or down as well, by rightclicking the
 
 ###Optional Steps
 
-#####12) Open ArmA3 and Options -> Sound -> Turn the VON and Radio sliders all the way down.
-   (This removes the "ENEMY INFANTRY SPOTTED" and people using ingame VON spam)
-
-#####13)Default broadcasting hotkey for ACRE is Caps lock, if you want to rebind it do the following:
+#####12)Default broadcasting hotkey for ACRE is Caps lock, if you want to rebind it do the following:
    Open acre_keys.hpp with Notepad -> Edit -> Find -> 'class PTTradio' without the 's -> Change the 'key = 58'
    to something else (for the list of keys and numbers, scroll all the way down) -> Save
 
-#####14)Watch http://www.youtube.com/watch?v=qso322Ktizw for a video guide on ACRE usage.
+#####13)Watch http://www.youtube.com/watch?v=qso322Ktizw for a video guide on ACRE usage.
 
 
 # Troubleshooting
