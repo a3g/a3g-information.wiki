@@ -15,7 +15,6 @@ The Optional Mod Pack is included in the Btsync at this time so if you're synced
 * Mag Repack v3.1.0 - http://www.armaholic.com/page.php?id=19692
 * Streetlamp & Chemlight Upgrade v1.02 - http://www.armaholic.com/page.php?id=19639
 * Helmet Mounted IR Strobe A3 v1.3 - http://www.armaholic.com/page.php?id=23918
-* STHud Menu - http://dev.withsix.com/projects/sthud/files
 * Gear / Load Out Weight indicator v1.4 - http://www.armaholic.com/page.php?id=26288
 * Shacktac Stamina bar - http://www.armaholic.com/page.php?id=26237
 
