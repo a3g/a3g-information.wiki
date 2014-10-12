@@ -1,4 +1,4 @@
-#a3g Modpack Optional - 2014-09-04
+#a3g Modpack Optional 2014-09-04
 
 https://www.dropbox.com/s/qdtryairehgmbqp/%40a3gMPO.rar?dl=0
 
