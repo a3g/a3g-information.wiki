@@ -67,7 +67,7 @@ You're gonna want to put in the following:
 
    or 
   
-  -mod=@a3gMP;@a3gMPO;@a3gCP;@A3MP;@a3gMaps -nosplash
+  -mod=@a3gMP;@a3gMPO;@a3gCP;@A3MP;@a3gMaps;@agm -nosplash
    
 Just make sure there's a space before the first dash and a ; seperating each mod. And no ; at the end.
 **Do not add these mods through Expansions in game since it breaks them. **
