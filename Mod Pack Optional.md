@@ -1,20 +1,18 @@
-#a3g Modpack Optional 2014-11-02
-https://www.dropbox.com/s/hjazciruepxy0l0/a3g%20MPO.rar?dl=0
+#a3g Modpack Optional 2014-11-14
+https://mega.co.nz/#!fxN2CBZA!OknVbOQ1Scp2h5AhkToUJ0jN5viQWvx17sCQ4K1sl8k
 
 update 2014-11-14
-added Ares
+* added Ares
 
-update 2014-10-02
-updated arma3 preset launcher to 122
-added uireload to disabled
-added uicomass to disabled
-updated uivignette to disabled
-moved 101 editor to a3gMP
-removed BW_loadcalc, replaced by AGM_movement
-removed cjtf_irnohelma3, replaced by AGM
-moved vts_gestures to disabled, AGM has gestures
-
-**DISABLE ANY OTHER OPTIONAL MODPACK WHEN RUNNING THIS AND MAKE SURE NO DUPLICATE MODS ARE IN YOUR REGULAR @a3gMP OR OLDER OPTIONAL MODPACK FOLDER**
+update 2014-11-02
+* updated arma3 preset launcher to 122
+* added uireload to disabled
+* added uicomass to disabled
+* updated uivignette to disabled
+* moved 101 editor to a3gMP
+* removed BW_loadcalc, replaced by AGM_movement
+* removed cjtf_irnohelma3, replaced by AGM
+* moved vts_gestures to disabled, AGM has gestures
 
 **ADJUST YOUR LAUNCH PARAMETERS or use the included mod launcher
 -mod=@a3gMP;@a3gMPO;@a3gCP;@AIATP;@a3gMaps;@AGM;@RHSRFAF**
