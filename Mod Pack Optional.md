@@ -114,10 +114,10 @@ Adds more visible terrain contours and altitudes in both modes on the map screen
 ####bzly_UIvignette
 Removes the vignette from the edges of the screen.
 
-#bzly_UIreload
+####bzly_UIreload
 Hides the reload icon
 
-#bzly_UIcompass
+####bzly_UIcompass
 Bigger compass
 
 ####ExtraGroups
