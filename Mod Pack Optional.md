@@ -1,11 +1,23 @@
-#a3g Modpack Optional 2014-09-04
+#a3g Modpack Optional 2014-11-02
 https://www.dropbox.com/s/hjazciruepxy0l0/a3g%20MPO.rar?dl=0
 
+update 2014-11-14
+added Ares
+
+update 2014-10-02
+updated arma3 preset launcher to 122
+added uireload to disabled
+added uicomass to disabled
+updated uivignette to disabled
+moved 101 editor to a3gMP
+removed BW_loadcalc, replaced by AGM_movement
+removed cjtf_irnohelma3, replaced by AGM
+moved vts_gestures to disabled, AGM has gestures
 
 **DISABLE ANY OTHER OPTIONAL MODPACK WHEN RUNNING THIS AND MAKE SURE NO DUPLICATE MODS ARE IN YOUR REGULAR @a3gMP OR OLDER OPTIONAL MODPACK FOLDER**
 
 **ADJUST YOUR LAUNCH PARAMETERS or use the included mod launcher
--mod=@a3gMP;@a3gMPO;@a3gCP;@A3MP;@a3gMaps**
+-mod=@a3gMP;@a3gMPO;@a3gCP;@AIATP;@a3gMaps;@AGM;@RHSRFAF**
 
 If you are using the btsync, the Mod Pack Optional (MPO) is already in your Arma 3 folder.  It's a decent idea to have a look at the list and see which you like first.  However they all work together.  There are some that are enabled automatically when you add @a3gMPO; and there are some in a disabled folder, and even more like the Arma 3 Preset Mod Launcher that requires a separate installation.  All of these can be found in your MPO folder.  
 
@@ -28,18 +40,15 @@ lets you carry smaller static weapons and push small boats
 http://www.armaholic.com/page.php?id=26113
 adds extra post process effects for Zeuses to place
 
-####BW_LoadCalc
-http://www.armaholic.com/page.php?id=26288
-Displays your current gear weight and fatigue in the inventory screen
+####Ares
+https://github.com/astruyk/Ares/wiki
+Extra functionality for Zeuses
 
 ####bzly_UIgridnums
 Bigger gridnumbers, you no longer have to zoom in as much to read them
 
 ####chessmastersCommonLibrary
 Requirement for the curator Presets module
-
-####cjtf_irnohelma3
-Attachable strobes
 
 ####curatorPresets_Module
 Extra options for Zeuses. Spawn garrisons, make enmey crew dismount but leave in gunner and driver, surrender unit and more
@@ -83,10 +92,6 @@ Shacktack stamina bar
 http://www.armaholic.com/page.php?id=18963
 Foldable map whcih can be opened without losing sight of your surroundings
 
-####vts_gestures
-http://www.armaholic.com/page.php?id=20604
-commo rose for gesture animations
-
 ####Zeus compositions
 http://www.armaholic.com/page.php?id=26148
 Extra compositions for Zeuses to place down
@@ -109,6 +114,12 @@ Adds more visible terrain contours and altitudes in both modes on the map screen
 ####bzly_UIvignette
 Removes the vignette from the edges of the screen.
 
+#bzly_UIreload
+Hides the reload icon
+
+#bzly_UIcompass
+Bigger compass
+
 ####ExtraGroups
 http://www.armaholic.com/page.php?id=26345
 Extra groups for Zeus. The only interesting one is the HVT and bodyguard combo imo
@@ -118,7 +129,8 @@ http://www.armaholic.com/page.php?id=25962
 When attaching or removing an attachment from your weapon you perform an animation
 
 ####pansyfix_weaponactionmenu
-Removes the weapon selection from the actionmenu, instead use keybinds
+Removes the weapon selection from the actionmenu, instead use keybinds.
+//may conflict with optional agm_weaponselect
 
 ####rpa*
 http://www.armaholic.com/page.php?id=23560
@@ -127,3 +139,7 @@ Refined vehicles, physix fixes and changes. Renames vehicles to their closest re
 ####T_Helmetcam
 http://www.armaholic.com/page.php?id=19614
 Ability to display the feed from whoever is wearing tactical goggles
+
+####vts_gestures
+http://www.armaholic.com/page.php?id=20604
+commo rose for gesture animations
