@@ -3,6 +3,7 @@ https://mega.co.nz/#!fxN2CBZA!OknVbOQ1Scp2h5AhkToUJ0jN5viQWvx17sCQ4K1sl8k
 
 update 2014-11-14
 * added Ares
+* added bisign files
 
 update 2014-11-02
 * updated arma3 preset launcher to 122
