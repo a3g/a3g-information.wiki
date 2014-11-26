@@ -37,7 +37,7 @@ Settings -> Setup Wizard (make sure to use push to talk instead of Voice detecti
 Settings -> Plugins -> Tick ACRE Plugin
 	   
 #####4.3)Add our Teamspeak server to your Bookmarks:
-Bookmarks -> Add Bookmark -> Label it as you see fit -> Address: slashvg.voip01.com -> Nickname: Your ingame name -> Server Password: 123456
+Bookmarks -> Add Bookmark -> Label it as you see fit -> Address: 46.165.239.231 -> Nickname: Your ingame name -> Server Password: 123456
  
 #####4.4)(optional)Disable Teamspeak 3 announcer sounds 
 
