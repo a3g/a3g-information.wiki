@@ -8,7 +8,7 @@ temp copypaste
 Seriously. Check it. We wrote all this shit for a good reason.
 
 ###1)Use BTSync to sync up. 
-see    http://pastebin.com/7ca37zw0
+see    https://github.com/a3g/a3g-information/wiki/Guide-to-a3g-mod-installation
  
 ###2)Install Teamspeak version 3.0.12.
    Up/downgrade if you have a different version.
