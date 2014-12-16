@@ -1,6 +1,6 @@
 #CURRENT LAUNCH PARAMETERS AS OF 11/4/2014
 Copy and paste this into your steam launch parameters
--mod=@a3gMP;@a3gCP;@AIATP;@a3gMaps;@a3gMPO;@AGM;@RHSRFAF
+-mod=@a3gMP;@a3gCP;@AIATP;@a3gMaps;@a3gMPO;@AGM
 
 # What is BTSync?
 > BitTorrent Sync by BitTorrent, Inc is a proprietary peer-to-peer file synchronization tool available for Windows, Mac, Linux, Android, iOS, Windows Phone and BSD. It can sync files between devices on a local network, or between remote devices over the Internet via secure, distributed P2P technology.
@@ -35,7 +35,7 @@ Hit apply. A restart of the client may be needed.
 When the sync finishes you still have to install the 32 or 64 bit ACRE plugins for teamspeak. They are located in the "Readme" folder. For further information about setting up ACRE consult the ACRE tutorial found at [this](http://pastebin.com/iZEkk8f0) link.
 Further you still need to add the launch parameter to your Arma 3 installation. To do that, hit right click on Arma 3 in the steam list of games. Select "Properties" -> "Set launch options" and add in the end the following statement: 
   
-`-mod=@a3gMP;@a3gCP;@AIATP;@a3gMaps;@a3gMPO;@AGM;@RHSRFAF`.
+`-mod=@a3gMP;@a3gCP;@AIATP;@a3gMaps;@a3gMPO;@AGM`.
 
 Alternatively, if this just made your head spin, there is an Arma 3 Preset Launcher for mods in the Optional Mod Pack that works flawlessly.
  
