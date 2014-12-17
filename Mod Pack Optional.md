@@ -17,7 +17,7 @@ update 2014-11-02
 * moved vts_gestures to disabled, AGM has gestures
 
 **ADJUST YOUR LAUNCH PARAMETERS or use the included mod launcher
--mod=@a3gMP;@a3gMPO;@a3gCP;@AIATP;@a3gMaps;@AGM;@RHSRFAF**
+-mod=@a3gMP;@a3gMPO;@a3gCP;@AIATP;@a3gMaps;@AGM**
 
 If you are using the btsync, the Mod Pack Optional (MPO) is already in your Arma 3 folder.  It's a decent idea to have a look at the list and see which you like first.  However they all work together.  There are some that are enabled automatically when you add @a3gMPO; and there are some in a disabled folder, and even more like the Arma 3 Preset Mod Launcher that requires a separate installation.  All of these can be found in your MPO folder.  
 
