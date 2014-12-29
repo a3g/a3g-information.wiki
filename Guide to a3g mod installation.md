@@ -17,18 +17,20 @@ BTSync can be downloaded at the [official site](http://www.getsync.com/download)
 The installation should be pretty straight forward. Choose a location where you want to have the software installed. If it asks you to choose between standard or entering a secret already, choose "standard".
     
 ### Setting up the sync
-After you start BTSync you should see a simple GUI with Tabs on top labeled as "My Sync" - "Devices" - "Transfers" - "History" and "Preferences".
+After you start BTSync you should see a simple GUI with a big blue button in the top left that says "Add Folder" and three icons in the top right.
 
 ### Changing Device Name | _optional_ | _recommended_
-To have a maximum amount of privacy I suggest you to change the device name that can't be pointed to your nickname or personal informations. Hit the "Preferences"-Tab and search for "Device Name". You can enter whatever you like. I recommend to choose a random string of characters, one can be quickly obtained [here](https://www.random.org/passwords/?num=1&len=24&format=plain&rnd=new).
-Hit apply. A restart of the client may be needed.
+To have a maximum amount of privacy I suggest you to change the device name that can't be pointed to your nickname or personal informations. Click the gear icon and select preferences. An overlay will appear and right at the top of it you can see your device name. Hit "Edit" to change it, you can enter whatever you like. I recommend to choose a random string of characters, one can be quickly obtained [here](https://www.random.org/passwords/?num=1&len=24&format=plain&rnd=new).
+You can close the overlay with the X in the top right. A restart of the client may be needed.
 
 ### Setting up the sync folder
-* Change to the "Folders"-Tab and hit "Add a Sync Folder".
-* As secret enter `BLGUIZXK5IY2PTZ3VMLUXEZ2MAOY3RNW4`.
-* As folder select your ArmA3 folder within the Steam folder. It should look something like this: C:\Program Files (x86)\Steam\SteamApps\common\Arma 3
-* Hit okay.
-* Now you need to enable DHT. In My Sync, Right click on your SyncFolder and select Folder Info. Go to the Properties tab and tick 'Search DHT network'.
+* Click the gear icon in the top right and select "Enter a key...".
+* As key enter `BLGUIZXK5IY2PTZ3VMLUXEZ2MAOY3RNW4`.
+* Hit "Next" and select your ArmA3 folder within the Steam folder. It should look something like this: C:\Program Files (x86)\Steam\SteamApps\common\Arma 3
+* Once you select the folder, it should appear in the table in your BTSynch.
+* Now you need to enable DHT. If your cursor is over the "Arma 3" row, two buttons will appear on the right of it. Click the one if the three dots and select preferences.
+* Make sure "Search DHT network" and "Overwrite changed files" are enabled and close the preferences overlay.
+* It might take a while until BTSynch starts synching. Once it's done, a green tick will appear in the status column.
 * If you already have the mods installed. Check the FAQ below - it should answer your questions about modified data. BTSync should start the syncing process automatically. It may take a while.
 
 ### Setting up Arma 3
