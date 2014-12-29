@@ -7,7 +7,7 @@ Copy and paste this into your steam launch parameters
 
 Wikipedia
 
-# Setting up BTSync
+## Setting up BTSync
 Follow every step. Seriously. They are all important.
 
 ### Obtaining BTSync
@@ -15,9 +15,8 @@ BTSync can be downloaded at the [official site](http://www.getsync.com/download)
 
 ### Installing BTSync
 The installation should be pretty straight forward. Choose a location where you want to have the software installed. If it asks you to choose between standard or entering a secret already, choose "standard".
-    
-### Setting up the sync
-After you start BTSync you should see a simple GUI with a big blue button in the top left that says "Add Folder" and three icons in the top right.
+
+Once the installation is done and you start BTSync you should see a simple GUI with a big blue button in the top left that says "Add Folder" and three icons in the top right.
 
 ### Changing Device Name | _optional_ | _recommended_
 To have a maximum amount of privacy I suggest you to change the device name that can't be pointed to your nickname or personal informations. Click the gear icon and select preferences. An overlay will appear and right at the top of it you can see your device name. Hit "Edit" to change it, you can enter whatever you like. I recommend to choose a random string of characters, one can be quickly obtained [here](https://www.random.org/passwords/?num=1&len=24&format=plain&rnd=new).
@@ -33,7 +32,7 @@ You can close the overlay with the X in the top right. A restart of the client m
 * It might take a while until BTSynch starts synching. Once it's done, a green tick will appear in the status column.
 * If you already have the mods installed. Check the FAQ below - it should answer your questions about modified data. BTSync should start the syncing process automatically. It may take a while.
 
-### Setting up Arma 3
+## Setting up Arma 3
 When the sync finishes you still have to install the 32 or 64 bit ACRE plugins for teamspeak. They are located in the "Readme" folder. For further information about setting up ACRE consult the ACRE tutorial found at [this](http://pastebin.com/iZEkk8f0) link.
 Further you still need to add the launch parameter to your Arma 3 installation. To do that, hit right click on Arma 3 in the steam list of games. Select "Properties" -> "Set launch options" and add in the end the following statement: 
   
