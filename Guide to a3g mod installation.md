@@ -33,7 +33,7 @@ You can close the overlay with the X in the top right. A restart of the client m
 * If you already have the mods installed. Check the FAQ below - it should answer your questions about modified data. BTSync should start the syncing process automatically. It may take a while.
 
 ## Setting up Arma 3
-When the sync finishes you still have to install the 32 or 64 bit ACRE plugins for teamspeak. They are located in the "Readme" folder. For further information about setting up ACRE consult the ACRE tutorial found at [this](http://pastebin.com/iZEkk8f0) link.
+When the sync finishes you still have to install the 32 or 64 bit ACRE plugins for teamspeak. They are located in the "Readme" folder. For further information about setting up ACRE consult the ACRE tutorial found at [this](https://github.com/a3g/a3g-information/wiki/ACRE-Guide) link.
 Further you still need to add the launch parameter to your Arma 3 installation. To do that, hit right click on Arma 3 in the steam list of games. Select "Properties" -> "Set launch options" and add in the end the following statement: 
   
 `-mod=@a3gMP;@a3gCP;@AIATP;@a3gMaps;@a3gMPO;@AGM`.
