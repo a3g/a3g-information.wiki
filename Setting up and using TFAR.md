@@ -1,5 +1,5 @@
 ***
-**Please follow every step of this guide. It is very important that you read everything carefully and follow every step.**  
+### **It is very important that you read everything carefully and follow every step.**  
 If you don't, chances are high that you won't be able to communicate with anyone during ops or that you will miss some orders.
 ***
 ## Installation
