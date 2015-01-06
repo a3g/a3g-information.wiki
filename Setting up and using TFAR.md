@@ -78,7 +78,7 @@ The backpack radios work exactly the same as the personal radios. The only diffe
 * press Alt+P to configure your radio
 
 ### 5. Radio etiquette
-For anybody:
+**For anybody:**
 * Only transmit *important* information with your radio
 * Let others finish before you start talking
 * Speak slow and clear, do not shout
@@ -89,7 +89,7 @@ For anybody:
 * If a message is directed at you, make sure to respond at least with "Copy" or "Negative"
 * If you didn't get a message on the radio because you were distracted or it came in scrambled say "Say again?"
 
-For squadleaders and command:
+**For squadleaders and command:**
 * Your commands should be clear and have no room for misunderstandings
 * If you have an emergency message, you can interrupt others by saying "break break!"
 * If you hear a "break break!", stop transmitting if you are and listen closely
