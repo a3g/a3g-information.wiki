@@ -52,4 +52,23 @@ Push to talk: Caps Lock
 ***
 ## Usage
 ### 1. Talking directly to somebody
-To talk directly to somebody that is near you, you only have to press your PTT key. You can also change how far away somebody can hear you by pressing `Ctrl+Tab`, it will show your current talking mode in the bottom right of your screen.
+To talk directly to somebody that is near you, you only have to press your PTT key. You can also change how far away somebody can hear you by pressing `Ctrl+Tab`, it will show your current talking mode in the bottom right of your screen. For TvT games I would highly recommend to go on "Whisper" if you have radios.
+
+### 2. Talking via the rifleman radios
+Usually missions provide every player with a rifleman radio. They are meant to be used for important communications within your squad such as calling out enemies or calling for a medic; personal blogs do not belong on a radio channel. Please see [radio etiquette]() for proper procedures.
+
+To transmit a message with your radio, press Caps Lock. An overlay in the bottom right of your screen will show up, telling you that you are currently transmitting, which radio you are transmitting with, what channel you are currently on and what frequency that channel is currently set to. Once you release Caps Lock it will say "Transmitted".
+
+On mission start ask your squad leader what channel your squad is on. Most of the time Alpha will be on channel 1, Bravo on channel 2 and so on. To switch channels open your radio menu by pressing Ctrl+P. You can left and right click on the channel selector, when you switch channels it will tell you your current channel in the bottom right of the screen and on the radio programmer if you have one. Once you think you are on the right channel you can confirm this by quickly asking "Radio check?" via the radio and seeing if your squadleader responds.  
+Additionally you can set the volume of your radio with the volume selector.
+
+Rifleman radios have a maxium range of 2km. Be aware that hilly terrain can decrease this range significantly.
+
+### 3. Talking via the personal radios (for squadleaders)
+For basic functionality the personal radios work exactly the same as rifleman radios. However, they have some more features and can be used to contact command if you don't have a backpack radio since they have a maxium range of 5km.
+
+One of these features is setting the radio to only play a channel on your left or right ear. This makes it easy to know if a message is sent via the command channel or the squad channel. I would highly recommend to set the command channel to the side which you can concentrate on better and your squad channel to the other one. Which side that is is personal preference. To switch which ear you can hear a channel on, press "Stereo settings" on your radio.
+
+If you don't have a backpack radio, you can receive and transmit on two channels with a personal radio. For this you can set a default channel and additional channel. Switch to the channel you want as an additional channel, press "Set additional channel" and press "Stereo settings" to set it to one ear if so desired. Now switch back to your default channel (you can set your default channel to the other ear). You can transmit over your default channel by pressing Caps Lock as usual and you can transmit over your additional channel by pressing T.
+
+The last feature is that you can turn on the speakers of your radio which will make people that are near you able to hear what you can hear. Simply press the "Speakers" button to enable and disable the speakers.
