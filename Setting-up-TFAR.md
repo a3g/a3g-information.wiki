@@ -21,9 +21,9 @@ Make sure ArmA and Teamspeak are installed on the same harddrive. You're not req
 **Do NOT use a different version of Teamspeak and do NOT update, or TFAR might no more work!**
 
 ### 3. Install the TFAR Teamspeak plugin
-Open up your Arma 3 folder (usually found in `Program Files/Steam/Steamapps/Arma 3`). Btsynch will have downloaded the mod folders into this directory and one of these contains the plugin.
+Open up your Arma 3 folder (usually found in `C:\Program Files\Steam\SteamApps\common\Arma 3`). Btsynch will have downloaded the mod folders into this directory and one of these contains the plugin.
 
-Open `@a3g_MPO/teamspeak`. In this folder you will find some DLL files and 3 radio sound folders. Copy the appropriate DLL (so the 32bit one if you use 32bit Teamspeak, same thing for 64bit) and the `radio-sounds` folder in your Teamspeak plugin folder which can usually find under `Program Files/Teamspeak 3 Client/Plugins`.
+Open `@a3gMP/teamspeak`. In this folder you will find some DLL files and 3 radio sound folders. Copy the appropriate DLL (so the 32bit one if you use 32bit Teamspeak, same thing for 64bit) and the `radio-sounds` folder in your Teamspeak plugin folder which can usually find under `Program Files/Teamspeak 3 Client/Plugins`.
 If you dislike the radio sounds, you can overwrite the contents of the `radio-sounds` folder with the ones from `radio-sounds-old`.
 
 ### 4. Setting up Teamspeak
