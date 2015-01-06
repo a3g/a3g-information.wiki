@@ -1,7 +1,7 @@
 * **[Home](https://github.com/a3g/a3g-information/wiki)**
 * **For newbies**
  * [Installing the modpack](https://github.com/a3g/a3g-information/wiki/Guide-to-a3g-mod-installation)
- * [Setting up TFAR]()
+ * [Setting up TFAR](https://github.com/a3g/a3g-information/wiki/Setting-up-TFAR)
  * [Optional mods](https://github.com/a3g/a3g-information/wiki/Mod-Pack-Optional)
  * [Youtube guides](https://github.com/a3g/a3g-information/wiki/a3g-guides)
 * **For mission makers**
