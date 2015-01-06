@@ -28,10 +28,6 @@ Some mods are disabled by default, drag them from your disabled folder to the ad
 To customise keybinds, either check the userconfig or the new in game method in the ArmA options.
 
 
-####101_editor
-http://www.armaholic.com/page.php?id=20821
-Adds a bunch of items placeble in the editor for the mission makers. Other people don't need to have it installed
-
 ####a3g_config_fixes
 old akp fixes. lock on sound with the PCML, different icons for NVG goggles (sides) and minigrenades
 
