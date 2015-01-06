@@ -72,3 +72,13 @@ One of these features is setting the radio to only play a channel on your left o
 If you don't have a backpack radio, you can receive and transmit on two channels with a personal radio. For this you can set a default channel and additional channel. Switch to the channel you want as an additional channel, press "Set additional channel" and press "Stereo settings" to set it to one ear if so desired. Now switch back to your default channel (you can set your default channel to the other ear). You can transmit over your default channel by pressing Caps Lock as usual and you can transmit over your additional channel by pressing T.
 
 The last feature is that you can turn on the speakers of your radio which will make people that are near you able to hear what you can hear. Simply press the "Speakers" button to enable and disable the speakers.
+
+### 4. Talking via the long range/backpack radios (for squadleaders)
+The backpack radios work exactly the same as the personal radios. The only differences are:
+* maximum range is up to 20km
+* press Ctrl+Caps Lock to transmit via the long range radios
+* press Alt+P to configure your radio
+
+### 5. Radio etiquette
+
+### 6. Hotkeys
