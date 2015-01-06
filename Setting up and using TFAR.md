@@ -98,7 +98,7 @@ The backpack radios work exactly the same as the personal radios. The only diffe
 A: Command, this is Alpha.  
 C: This is command, send it.  
 A: Alpha has reached waypoint 1 and is about to push into Neochori, how copy?  
-C: Good copy Alpha, be advised, an enemy tank was spotted in the north of Neochori earlier so keep your AT read.  
+C: Good copy Alpha, be advised, an enemy tank was spotted in the north of Neochori earlier so keep your AT ready.  
 A: Copy that command.  
 You don't need to get super professional with your transmissions, but sticking to some rules makes it easier for everybody involved.
 
