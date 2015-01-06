@@ -1,6 +1,4 @@
-# WIP
-Working on this right now. If it's not finished when you read this, follow the [ACRE guide](https://github.com/a3g/a3g-information/wiki/ACRE-Guide), it works almost the same.
-# Setting up TFAR
+***
 **Please follow every step of this guide. It is very important that you read everything carefully and follow every step.**  
 If you don't, chances are high that you won't be able to communicate with anyone during ops or that you will miss some orders.
 ***
@@ -55,7 +53,7 @@ Push to talk: Caps Lock
 To talk directly to somebody that is near you, you only have to press your PTT key. You can also change how far away somebody can hear you by pressing `Ctrl+Tab`, it will show your current talking mode in the bottom right of your screen. For TvT games I would highly recommend to go on "Whisper" if you have radios.
 
 ### 2. Talking via the rifleman radios
-Usually missions provide every player with a rifleman radio. They are meant to be used for important communications within your squad such as calling out enemies or calling for a medic; personal blogs do not belong on a radio channel. Please see [radio etiquette]() for proper procedures.
+Usually missions provide every player with a rifleman radio. They are meant to be used for important communications within your squad such as calling out enemies or calling for a medic; personal blogs do not belong on a radio channel. Please see [radio etiquette](https://github.com/a3g/a3g-information/wiki/Setting-up-TFAR#5-radio-etiquette) for proper procedures.
 
 To transmit a message with your radio, press Caps Lock. An overlay in the bottom right of your screen will show up, telling you that you are currently transmitting, which radio you are transmitting with, what channel you are currently on and what frequency that channel is currently set to. Once you release Caps Lock it will say "Transmitted".
 
@@ -80,5 +78,29 @@ The backpack radios work exactly the same as the personal radios. The only diffe
 * press Alt+P to configure your radio
 
 ### 5. Radio etiquette
+For anybody:
+* Only transmit *important* information with your radio
+* Let others finish before you start talking
+* Speak slow and clear, do not shout
+* Think *before* you talk, keep your radio messages short and precise:
+ * Contact, patrol, south-east about 200m, at that church!
+ * Playername needs a medic to the west!
+* If you need a second to think but are not finished yet, say "break" and shortly interrupt your transmission
+* If a message is directed at you, make sure to respond at least with "Copy" or "Negative"
+* If you didn't get a message on the radio because you were distracted or it came in scrambled say "Say again?"
+
+For squadleaders and command:
+* Your commands should be clear and have no room for misunderstandings
+* If you have an emergency message, you can interrupt others by saying "break break!"
+* If you hear a "break break!", stop transmitting if you are and listen closely
+* Keep everyone updated on your position and status
+* A basic transmission should look like this:  
+A: Command, this is Alpha.  
+C: This is command, send it.  
+A: Alpha has reached waypoint 1 and is about to push into Neochori, how copy?  
+C: Good copy Alpha, be advised, an enemy tank was spotted in the north of Neochori earlier so keep your AT read.  
+A: Copy that command.  
+You don't need to get super professional with your transmissions, but sticking to some rules makes it easier for everybody involved.
 
 ### 6. Hotkeys
+If you open your map and click on Radio -> Controls in the top right you will get a complete list of all controls you need. Additionally you can change keybindings by going to Configure -> Controls -> Configure addons -> TFAR. You can also find a list with the default controls on the [TFAR website](http://radio.task-force.ru/en/#readme-item-2).
