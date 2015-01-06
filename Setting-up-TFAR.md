@@ -49,8 +49,6 @@ If you want, you can also disable the Teamspeak sound by selecting "Sounds deact
 Voice over network: 2x Caps Lock  
 Push to talk: Caps Lock
 
-### Done!
-
 ***
 ## Usage
 ### 1. Talking directly to somebody
