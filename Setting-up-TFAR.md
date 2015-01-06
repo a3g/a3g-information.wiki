@@ -1,5 +1,5 @@
 # WIP
-Working on this right now. If it's not finished when you read this, follow the (ACRE guide)[https://github.com/a3g/a3g-information/wiki/ACRE-Guide], it works almost the same.
+Working on this right now. If it's not finished when you read this, follow the [ACRE guide](https://github.com/a3g/a3g-information/wiki/ACRE-Guide), it works almost the same.
 # Setting up TFAR
 **Please follow every step of this guide. It is very important that you read everything carefully and follow every step.**
 
