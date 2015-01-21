@@ -11,7 +11,7 @@ If you select this a popup will tell you where you are bleeding from, if you are
 ### 2.1.2 Bandaging
 If you are bleeding, you need to bandage yourself to not bleed out. It depends on where you are bleeding from and how much you are bleeding how long it takes to bleed out. However it is usually better to sprint to cover first before bandaging yourself on an open field, just be aware that you might pass out if you are too low on blood. It depends on the mission maker if you can bandage all wounds with a single bandage or if you need one for each part where you are bleeding from.
 ### 2.1.3 Morphine
-If you are in pain you can give yourself morphine. Morphine will reduce the pain immideately, but you can overdose yourself. You should not take more than 4 morphine within a short amount of time. If you are unsure how much morphine you were given/you gave yourself, us the self diagnose first, it will tell you if you are on light or heavy painkillers.  
+If you are in pain you can give yourself morphine. Morphine will reduce the pain immideately, but you can overdose yourself. You should not take more than 3 morphine within a short amount of time. If you are unsure how much morphine you were given/you gave yourself, us the self diagnose first, it will tell you if you are on light or heavy painkillers.  
 I would recommend to save your morphine and only use it if necessary as pain gets reduced automatically with time.
 ## 2.2 Treating others
 Treating other works exactly the same as treating yourself, except you use the normal interaction menu instead of the self-interaction menu. If you see somebody that is unconscious, drag or carry him to cover (these options appear in the interaction menu as well), call a medic over and start bandaging them yourself until the medic arrives. **Make sure you don't put yourself in danger during this, else your team will have one more casualty and therefore one more problem.** Once the medic is there, protect him while he is treating the casualty.  
@@ -27,12 +27,17 @@ I would recommend this order instead:
 * Bandage
 * Epinephrine
 * Ask if morphine is needed
-
+ and disarm
 If you have multiple casualties it might be beneficial to let the player give himself morphine so you can meanwhile treat others.
 
 # 3. Other things
 ## 3.1 Using and disarming explosives
-You can set down and disarm explosives with the self-interaction menu. You need specific items to set off explosives apart from the timer, magnetic sensors and other things which are already on the explosive itsef. You can select which item to use when placing the explosive and it will give you a code. When setting them off you can use said code to identify which one you are setting off.
+You can set down explosives with the self-interaction menu. You need specific items to set off explosives apart from the timer, magnetic sensors and other things which are already on the explosive itsef. You can select which item to use when placing the explosive and it will give you a code. When setting them off you can use said code to identify which one you are setting off.
+
+To disarm explosives you use (for whatever reason) the self-interaction menu as well. You can defuse any explosive with the defusal kit and pick it up afterwards to use it yourself. If you are an explosive specialist and are carrying explosives I would recommend getting a defusal kit as well in case you misplaced a mine etc.
 
 ## 3.2 Backblast
 When firing rocket launchers they will create a backblast, wich can injure yourself and others. Make sure you don't have a wall behind you and shout "Backblast!" to warn people that you are about to fire. Wait for somebody to call "Clear!" before you fire.
+
+## 3.3 Fire control system
+Many vehicles won't have the auto-ranging anymore. To get the range press Tab once and it will measure the range to the target. If you have a moving target, hold Tab for about 1 second and it keep your reticle on the center of the target. The FCS will calculate how much you would have to lead the target and if you aim at the center of the target, the shot will be offset to the left or right and hit it.
