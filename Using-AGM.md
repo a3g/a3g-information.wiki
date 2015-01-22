@@ -27,7 +27,7 @@ I would recommend this order instead:
 * Bandage
 * Epinephrine
 * Ask if morphine is needed
- and disarm
+
 If you have multiple casualties it might be beneficial to let the player give himself morphine so you can meanwhile treat others.
 
 # 3. Other things
