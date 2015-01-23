@@ -1,4 +1,3 @@
-* **[Home](https://github.com/a3g/a3g-information/wiki)**
 * **For newbies**
  * [Installing the modpack](https://github.com/a3g/a3g-information/wiki/Guide-to-a3g-mod-installation)
  * [Setting up and using TFAR](https://github.com/a3g/a3g-information/wiki/Setting-up-and-using-TFAR)
