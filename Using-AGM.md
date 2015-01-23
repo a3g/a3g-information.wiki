@@ -41,3 +41,6 @@ When firing rocket launchers they will create a backblast, wich can injure yours
 
 ## 3.3 Fire control system
 Many vehicles won't have the auto-ranging anymore. To get the range press Tab once and it will measure the range to the target. If you have a moving target, hold Tab for about 1 second and it keep your reticle on the center of the target. The FCS will calculate how much you would have to lead the target and if you aim at the center of the target, the shot will be offset to the left or right and hit it.
+
+## 3.4 Vector IV
+The Vector IV is a high tech rangefinder, it is one of the most useful and most complex tools we currently have in our modpack. For basic operation, press and hold R until a red circle appears and then release it, the distance to the target will appear. Do the same with tab instead and it will show you the exact azimuth to the target. You can do much more with it and I would recommend you checking out the video on our Youtube channel about it or [this short manual](https://github.com/KoffeinFlummi/AGM/wiki/Getting-Started#vector-21).
