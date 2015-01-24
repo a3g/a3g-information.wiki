@@ -20,18 +20,16 @@ If you dislike the radio sounds, you can overwrite the contents of the `radio-so
 1. Go to Settings -> Setup Wizard, it will guide through the basic Teamspeak setup. Make sure to use push-to-talk (PTT) instead of voice activation.  
 I would recommend using a button that is always in your reach for PTT, so for example a thumb button if your mouse has one, or Tab or Space. Make sure that they don't interefere with any of Arma's hotkeys. You do not need to set any hotkeys apart from PTT.
 
-2. Go to Settings -> Options -> Hotkeys and select "Direct input" in the bottom right.
+2. Enable the TFAR plugin by going to Settings -> Plugins and ticking "Task Force Arma 3 Radio". Make sure you have the Acre plugin disabled if you have used that before.
 
-3. Enable the TFAR plugin by going to Settings -> Plugins and ticking "Task Force Arma 3 Radio". Make sure you have the Acre plugin disabled if you have used that before.
-
-4. Go to Bookmarks -> Add Bookmark and put in the following:  
+3. Go to Bookmarks -> Add Bookmark and put in the following:  
 Label: a3g  
 Address: 46.165.239.231  
 Nickname: Your ingame name  
 Server Password: 123456  
 If you want, you can also disable the Teamspeak sound by selecting "Sounds deactivated" as sound pack in the bottom right.
 
-5. Teamspeak must always run in Administrator mode or else your PTT key won't work. Right click on the ts3client_win**.exe in your Teamspeak directory and tick "Run this program as administator" in the compatibility tab.
+4. Teamspeak must always run in Administrator mode or else your PTT key won't work. Right click on the ts3client_win**.exe in your Teamspeak directory and tick "Run this program as administator" in the compatibility tab.
 
 ### 5. Setting up Arma
 1. Make sure Arma always runs in Administrator mode. Right click on the arma3.exe in your Arma 3 directory and tick "Run this program as administator" in the compatibility tab.
