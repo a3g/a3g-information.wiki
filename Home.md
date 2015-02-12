@@ -6,4 +6,5 @@
  * [How to frames](https://github.com/a3g/a3g-information/wiki/How-to-frames)
  * [Youtube guides](https://github.com/a3g/a3g-information/wiki/a3g-guides)
 * **For mission makers**
+ * [TFAR for mission makers](https://github.com/a3g/a3g-information/wiki/TFAR-for-mission-makers)
  * [Bug tracker tickets](https://github.com/a3g/a3g-information/wiki/a3g-guides)
