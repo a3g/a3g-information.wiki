@@ -44,7 +44,7 @@ Push to talk: Caps Lock
 To talk directly to somebody that is near you, you only have to press your PTT key. You can also change how far away somebody can hear you by pressing `Ctrl+Tab`, it will show your current talking mode in the bottom right of your screen. For TvT games I would highly recommend to go on "Whisper" if you have radios.
 
 ### 2. Talking via the rifleman radios
-Usually missions provide every player with a rifleman radio. They are meant to be used for important communications within your squad such as calling out enemies or calling for a medic; personal blogs do not belong on a radio channel. Please see [radio etiquette](https://github.com/a3g/a3g-information/wiki/Setting-up-TFAR#5-radio-etiquette) for proper procedures.
+Usually missions provide every player with a rifleman radio. They are meant to be used for important communications within your squad such as calling out enemies or calling for a medic; personal blogs do not belong on a radio channel. Please see [radio etiquette](https://github.com/a3g/a3g-information/wiki/Setting-up-and-using-TFAR#5-radio-etiquette) for proper procedures.
 
 To transmit a message with your radio, press Caps Lock. An overlay in the bottom right of your screen will show up, telling you that you are currently transmitting, which radio you are transmitting with, what channel you are currently on and what frequency that channel is currently set to. Once you release Caps Lock it will say "Transmitted".
 
