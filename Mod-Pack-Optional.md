@@ -1,3 +1,16 @@
+
+***
+
+#THIS IS DEPRECATED, NEW GUIDE COMING SOON™
+
+***
+
+
+
+
+
+
+
 #a3g Modpack Optional 2014-11-14
 **_BTSync users already have this package._**
 
