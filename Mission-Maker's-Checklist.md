@@ -4,6 +4,7 @@ Go through each of these points before uploading your mission to the server:
  * The format should be `GAMETYPE Slotcount Missionname`, e.g. `COOP 32 Rabble Rousers`
  * Common gametypes are COOP, TVT and ZEUS, try to stick to those
  * For optional slots, use the format `Recommended+Optional`, e.g. `25+7`
+ * Add your version number at the end (especially if you make an update so people can see that it has been updated)
 * Make sure you have a basic description.ext with essential settings
  * This includes a valid header, the author name being set and having respawn set so that slots don't disappear by disconnecting users
  * A sample description.ext can be found below
@@ -15,11 +16,12 @@ Go through each of these points before uploading your mission to the server:
  * If you need invincibility, enable the debug console (see the sample description.ext below) and type  
 `player allowDamage false;`  
 and press local execute. If you are testing this with multiple people, press global execute to make everyone invincible.
-* Make sure your PBO filename does not contain any spaces or weird characters, since Arma doesn't like those, replace spaces with underscores for example
-
+* Make sure your PBO filename follows some basic guidelines
+ * It should not contain any spaces or weird characters, since Arma doesn't like those, replace spaces with underscores for example
+ * It is recommended to follow the same format as the name you set in the Intel field
+ * Add your version number to the end of the PBO (in front of .Mapname.pbo)
 
 ***
-
 
 ## Sample description.ext
 ```
