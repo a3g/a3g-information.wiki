@@ -1,4 +1,3 @@
-# Mission Maker's Checklist
 Go through each of these points before uploading your mission to the server:
 * Make sure the mission name is set in the Intel screen
  * If it isn't, click the the cloud icon in the top left of the editor
