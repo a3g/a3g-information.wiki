@@ -35,7 +35,7 @@ disabledAI = 1;							//Disables unused slots being filled by AI
 enableDebugConsole = 1;					//Enables the debug console for admins
 
 respawn = 3;							//Respawn type base - no seagulls, doesn't destroy slot on disconnect
-respawnTemplatesCiv[] = {"Spectator"};	//Go in Arma 3 Vanilla spectator mode after death
+respawnTemplates[] = {"Spectator"};	//Go in Arma 3 Vanilla spectator mode after death
 respawnDelay = 10e10;					//Don't actually respawn
 respawnDialog = 0;						//Don't show scoreboard
 
