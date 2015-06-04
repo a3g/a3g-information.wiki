@@ -1,6 +1,6 @@
-#CURRENT LAUNCH PARAMETERS AS OF 11/4/2014
+#CURRENT LAUNCH PARAMETERS AS OF 2015-06-01
 Copy and paste this into your steam launch parameters
--mod=@a3gMP;@a3gCP;@AIATP;@a3gMaps;@a3gMPO;@AGM
+-mod=@a3gMP;@a3gCP;@AIATP;@a3gMaps;
 
 # What is BTSync?
 > BitTorrent Sync by BitTorrent, Inc is a proprietary peer-to-peer file synchronization tool available for Windows, Mac, Linux, Android, iOS, Windows Phone and BSD. It can sync files between devices on a local network, or between remote devices over the Internet via secure, distributed P2P technology.
